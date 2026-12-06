@@ -413,3 +413,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .case-head { max-width: none; }
 .case-head h3 { text-wrap: wrap; }
 .project.case:not(.water):not(.covid) .case-split.build { align-items: center; }
+
+/* Wheel build section with the assembly drawing */
+.case-split.build.assembly { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; }
+.case-split.build.assembly > .fig .photo { background: #ffffff; }
+@media (max-width: 900px) { .case-split.build.assembly { grid-template-columns: 1fr; } }
